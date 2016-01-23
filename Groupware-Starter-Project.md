@@ -45,3 +45,43 @@ Still no grouping but we add in a few more apps:
 ## Milestone 3
 
 Create a branch off of the single group starter project, and work on making various apps partitioned by group.
+
+
+# Existing Starter Projects
+
+It might be even easier to start work on existing starter projects prior to even Milestone 1.
+
+
+## Documents
+
+The [Documents Starter Project](https://github.com/pinax/pinax-starter-projects/tree/documents) could motivate improvements in:
+
+* Documents via [pinax-documents](https://github.com/pinax/pinax-documents/)
+* Ratings (on documents) via [pinax-ratings](https://github.com/pinax/pinax-ratings/)
+
+Some of the biggest work around Documents is the front-end of some great looking and functioning UI with templates that ideally get pushed back to [pinax-theme-bootstrap](http://github.com/pinax/pinax-theme-bootstrap).
+
+
+## Wiki
+
+The [Wiki Starter Project](https://github.com/pinax/pinax-starter-projects/tree/wiki) could motivate improvements in:
+
+* Wikis via [pinax-wiki](https://github.com/pinax/pinax-wiki/)
+
+This too is likely mostly improving the user experience through tidying up the UI and pushing templates back to PTB.
+
+
+## Blog
+
+The [Blog Starter Project](https://github.com/pinax/pinax-starter-projects/tree/blog) could motivate improvements in:
+
+* Blogs (still focusing on single user) via [pinax-blog](https://github.com/pinax/pinax-blog/)
+* Comments (on blog posts) via [pinax-comments](https://github.com/pinax/pinax-comments/)
+
+The current blog project is pretty useful for a single user blog where the author will just use the admin and has no need for commenting.  One thing that would be cool to add to the existing `blog` branch is some front-end admin for authoring and managing blog content without using the admin.
+
+Then once that is done, branch, creating a `blog-multi-user` branch, and build out the ability to have multiple blogs on a single site partitioned by user/author.
+
+I am not sure where the best place to integrate comments as I find it useful to have a blog without comments, not to mention there is the whole issue of solving authentication with comments and you typically want to have people be able to comment without having to establish identity on your site first, but `pinax-comments` really is designed for a more trusted environment.  So the question is, do we add features to `pinax-comments` to support a commenting environment like a public blog, or implement `pinax-comments` on some other content model in another starter project.
+
+
