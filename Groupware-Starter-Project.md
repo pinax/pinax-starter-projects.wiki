@@ -21,9 +21,9 @@ In addition to group-only partitioning there could be some apps that have a glob
 
 ## Milestone 1
 
-**No Grouping / Group of One** - we need to do a lot of work on most of these apps without regard for how to solve group partitioning
+**No Grouping / Group of One** - we need to do a lot of work on most of these apps without regard for how to solve group partitioning. In fact, this can be it's own starter project (it's own branch).  It can be branched from [`account`](https://github.com/pinax/pinax-starter-projects/tree/account) and named something like `community` with the idea that this site could be used to stand up a community based site for a club or organization to use.
 
-In addition, I think the first milestone should focus on just a subset of the apps:
+The first milestone should focus on just a subset of the apps:
 
 * User to User Messaging via [pinax-messages](https://github.com/pinax/pinax-messages/)
 * Documents via [pinax-documents](https://github.com/pinax/pinax-documents/)
@@ -33,6 +33,8 @@ In addition, I think the first milestone should focus on just a subset of the ap
 * Pages via [pinax-pages](https://github.com/pinax/pinax-pages/)
 
 ## Milestone 2
+
+We might just roll this into the `community` project from **Milestone 1** or branch and call it `community-plus` or something.  Not sure yet.
 
 Still no grouping but we add in a few more apps:
 
