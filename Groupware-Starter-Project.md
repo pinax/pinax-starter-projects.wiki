@@ -35,7 +35,13 @@ The [Documents Starter Project](https://github.com/pinax/pinax-starter-projects/
   * [ ] [#4 All templates should be under `pinax/documents/`](https://github.com/pinax/pinax-documents/issues/4)
   * [ ] [#3 Implement document deletion](https://github.com/pinax/pinax-documents/issues/3)
 * Ratings (on documents) via [pinax-ratings](https://github.com/pinax/pinax-ratings/)
-* Comments (on blog posts) via [pinax-comments](https://github.com/pinax/pinax-comments/)
+* Comments (on documents) via [pinax-comments](https://github.com/pinax/pinax-comments/)
+
+See the following issues in the starter project itself:
+
+* [ ] [#18 Update documents starter project for outlined changes in `pinax-documents`](https://github.com/pinax/pinax-starter-projects/issues/18)
+* [ ] [#19 Add ratings on documents](https://github.com/pinax/pinax-starter-projects/issues/19)
+* [ ] [#20 Add commenting on documents](https://github.com/pinax/pinax-starter-projects/issues/20)
 
 Some of the biggest work around Documents is the front-end of some great looking and functioning UI with templates that ideally get pushed back to [pinax-theme-bootstrap](http://github.com/pinax/pinax-theme-bootstrap).
 
