@@ -28,11 +28,11 @@ In addition to group-only partitioning there could be some apps that have a glob
 The [Documents Starter Project](https://github.com/pinax/pinax-starter-projects/tree/documents) could motivate improvements in:
 
 * Documents via [pinax-documents](https://github.com/pinax/pinax-documents/)
-  * [ ] [#8 Move post_save receiver to receivers.py](https://github.com/pinax/pinax-documents/issues/8)
+  * [x] [#8 Move post_save receiver to receivers.py](https://github.com/pinax/pinax-documents/issues/8)
   * [ ] [#7 Add HookSets](https://github.com/pinax/pinax-documents/issues/7)
-  * [ ] [#6 Update all urls with the pinax prefix](https://github.com/pinax/pinax-documents/issues/6)
+  * [x] [#6 Update all urls with the pinax prefix](https://github.com/pinax/pinax-documents/issues/6)
   * [ ] [#5 Rewrite views as class based views](https://github.com/pinax/pinax-documents/issues/5)
-  * [ ] [#4 All templates should be under `pinax/documents/`](https://github.com/pinax/pinax-documents/issues/4)
+  * [x] [#4 All templates should be under `pinax/documents/`](https://github.com/pinax/pinax-documents/issues/4)
   * [ ] [#3 Implement document deletion](https://github.com/pinax/pinax-documents/issues/3)
 * Ratings (on documents) via [pinax-ratings](https://github.com/pinax/pinax-ratings/)
   * [ ] [#4 Display overall ratings as stars](https://github.com/pinax/pinax-ratings/issues/4)
