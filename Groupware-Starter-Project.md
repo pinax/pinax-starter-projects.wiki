@@ -50,13 +50,13 @@ The [Documents Starter Project](https://github.com/pinax/pinax-starter-projects/
   * [ ] [#31 Refactor overall_rating template tag](https://github.com/pinax/pinax-ratings/issues/31)
   * [ ] [#32 Pull out statics into an npm package](https://github.com/pinax/pinax-ratings/issues/32)
 * Comments (on documents) via [pinax-comments](https://github.com/pinax/pinax-comments/)
-  * [ ] [#8 Update against latest pinax-starter-app](https://github.com/pinax/pinax-comments/issues/8)
-  * [ ] [#9 Rewrite views as class based views](https://github.com/pinax/pinax-comments/issues/9)
-  * [ ] [#10 Add migrations](https://github.com/pinax/pinax-comments/issues/10)
+  * [x] [#8 Update against latest pinax-starter-app](https://github.com/pinax/pinax-comments/issues/8)
+  * [x] [#9 Rewrite views as class based views](https://github.com/pinax/pinax-comments/issues/9)
+  * [x] [#10 Add migrations](https://github.com/pinax/pinax-comments/issues/10)
   * [ ] [#11 Add django-conf for settings](https://github.com/pinax/pinax-comments/issues/11)
-  * [ ] [#12 Use DUA if available for login required](https://github.com/pinax/pinax-comments/issues/12)
+  * [x] [#12 Use DUA if available for login required](https://github.com/pinax/pinax-comments/issues/12)
   * [ ] [#13 Drop authorization code for hooksets](https://github.com/pinax/pinax-comments/issues/13)
-  * [ ] [#14 Rewrite template tags to be assignment tags](https://github.com/pinax/pinax-comments/issues/14)
+  * [x] [#14 Rewrite template tags to be assignment tags](https://github.com/pinax/pinax-comments/issues/14)
 
 See the following issues in the starter project itself:
 
