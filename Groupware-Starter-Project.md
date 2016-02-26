@@ -42,7 +42,7 @@ The [Documents Starter Project](https://github.com/pinax/pinax-starter-projects/
   * [ ] [#23 Update and merge the one step voting widget PR](https://github.com/pinax/pinax-ratings/issues/23)
   * [ ] [#24 Add django-appconf for settings/configuration](https://github.com/pinax/pinax-ratings/issues/24)
   * [ ] [#25 Rewrite view as a class based view](https://github.com/pinax/pinax-ratings/issues/25)
-  * [ ] [#26 Add hookset to provide a hook for reformatting the data returned from teh POST](https://github.com/pinax/pinax-ratings/issues/26)
+  * [ ] [#26 Add hookset to provide a hook for reformatting the data returned from the POST](https://github.com/pinax/pinax-ratings/issues/26)
   * [ ] [#27 Update app for Django 1.9 compatiblity](https://github.com/pinax/pinax-ratings/issues/27)
   * [ ] [#28 Do the custom user model integration correctly](https://github.com/pinax/pinax-ratings/issues/28)
   * [ ] [#29 Refactor categories.py](https://github.com/pinax/pinax-ratings/issues/29)
