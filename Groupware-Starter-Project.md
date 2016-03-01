@@ -29,9 +29,9 @@ The [Documents Starter Project](https://github.com/pinax/pinax-starter-projects/
 
 * Documents via [pinax-documents](https://github.com/pinax/pinax-documents/)
   * [x] [#8 Move post_save receiver to receivers.py](https://github.com/pinax/pinax-documents/issues/8)
-  * [ ] [#7 Add HookSets](https://github.com/pinax/pinax-documents/issues/7)
+  * [x] [#7 Add HookSets](https://github.com/pinax/pinax-documents/issues/7)
   * [x] [#6 Update all urls with the pinax prefix](https://github.com/pinax/pinax-documents/issues/6)
-  * [ ] [#5 Rewrite views as class based views](https://github.com/pinax/pinax-documents/issues/5)
+  * [x] [#5 Rewrite views as class based views](https://github.com/pinax/pinax-documents/issues/5)
   * [x] [#4 All templates should be under `pinax/documents/`](https://github.com/pinax/pinax-documents/issues/4)
   * [ ] [#3 Implement document deletion](https://github.com/pinax/pinax-documents/issues/3)
   * [ ] [#13 Implement folder deletion](https://github.com/pinax/pinax-documents/issues/13)
