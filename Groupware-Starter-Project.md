@@ -53,7 +53,7 @@ The [Documents Starter Project](https://github.com/pinax/pinax-starter-projects/
   * [x] [#8 Update against latest pinax-starter-app](https://github.com/pinax/pinax-comments/issues/8)
   * [x] [#9 Rewrite views as class based views](https://github.com/pinax/pinax-comments/issues/9)
   * [x] [#10 Add migrations](https://github.com/pinax/pinax-comments/issues/10)
-  * [ ] [#11 Add django-conf for settings](https://github.com/pinax/pinax-comments/issues/11)
+  * [x] [#11 Add django-conf for settings](https://github.com/pinax/pinax-comments/issues/11)
   * [x] [#12 Use DUA if available for login required](https://github.com/pinax/pinax-comments/issues/12)
   * [ ] [#13 Drop authorization code for hooksets](https://github.com/pinax/pinax-comments/issues/13)
   * [x] [#14 Rewrite template tags to be assignment tags](https://github.com/pinax/pinax-comments/issues/14)
