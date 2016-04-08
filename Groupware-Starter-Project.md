@@ -4,6 +4,8 @@ The Groupware Starter Project is should demonstrate how to use a host of differe
 
 In addition to group-only partitioning there could be some apps that have a global context.
 
+If you want to find out more about the Groupware Starter Project, please watch [this short video](https://www.youtube.com/watch?v=kjQCYkL-bhU) (starting at 6:43).
+
 # Features / Apps
 
 * User to User Messaging via [pinax-messages](https://github.com/pinax/pinax-messages/)
@@ -115,6 +117,5 @@ Still no grouping but we add in a few more apps:
 ## Milestone 3
 
 Create a branch off of the single group starter project, and work on making various apps partitioned by group.
-
 
 
