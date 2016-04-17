@@ -57,7 +57,7 @@ The [Documents Starter Project](https://github.com/pinax/pinax-starter-projects/
   * [x] [#10 Add migrations](https://github.com/pinax/pinax-comments/issues/10)
   * [x] [#11 Add django-conf for settings](https://github.com/pinax/pinax-comments/issues/11)
   * [x] [#12 Use DUA if available for login required](https://github.com/pinax/pinax-comments/issues/12)
-  * [ ] [#13 Drop authorization code for hooksets](https://github.com/pinax/pinax-comments/issues/13)
+  * [x] [#13 Drop authorization code for hooksets](https://github.com/pinax/pinax-comments/issues/13)
   * [x] [#14 Rewrite template tags to be assignment tags](https://github.com/pinax/pinax-comments/issues/14)
 
 See the following issues in the starter project itself:
