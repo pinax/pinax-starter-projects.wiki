@@ -19,4 +19,6 @@
 ## Community
 ## Forum
 ## Groupware
+## Conference
+## LMS
 
