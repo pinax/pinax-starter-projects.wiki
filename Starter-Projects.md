@@ -16,4 +16,6 @@
 
 ## Scrum Project Management
 ## CRM
+## Community
+## Forum
 
