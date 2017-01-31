@@ -2,7 +2,7 @@
 
 The Groupware Starter Project demonstrates how to use a host of different Pinax apps in a configuration around being able to create and join groups where the content from those apps are partitioned by the group.
 
-In addition to group-only partitionitng there could be some apps that have a global context.
+In addition to group-only partitioning there could be some apps that have a global context.
 
 If you want to find out more about the Groupware Starter Project, please watch [this short video](https://www.youtube.com/watch?v=kjQCYkL-bhU) (starting at 6:43).
 
