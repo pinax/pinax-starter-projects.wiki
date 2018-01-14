@@ -14,8 +14,24 @@ Furthermore, we should add a starter project to this repo, likely a branch off o
 
 Apps that seem to have a natural partitioning within Symposion:
 
-[x] - Submissions - [pinax-submissions](https://github.com/pinax/pinax-submissions)
-[ ] - 
-[ ] - 
-[ ] - 
-[ ] -  
+[x] - Proposals / Reviews - [pinax-submissions](https://github.com/pinax/pinax-submissions)
+[x] - Teams - [pinax-teams](https://github.com/pinax/pinax-teams)
+[ ] - Sponsorships
+[ ] - Speakers - _this might be better just done at the project level as it's just profiles and that seems to always be something worth customizing_
+[ ] - Scheduling - _this is probably the most complex and coupled but I think with a few tricks we could decouple a bit and make it more generally useful to schedule a combination of resources over the course of a fixed time period_
+[ ] - Conference - _like `Speakers` this might be best left to a project level app rather than something reusable_
+
+
+### Phase 2: Starter Project
+
+Pull these components together into a starter project template.  This will involve:
+
+[ ] - new templates in [pinax-templates](https://github.com/pinax/pinax-templates) for each of the apps
+[ ] - new styles in `static/src/scss/apps/`
+[ ] - possible new JS in `static/src/js/`
+[ ] - possible some fixtures for a better out of the box experience
+
+
+### Phase 3: Promotion
+
+We should setup a site to demonstrate and document how to use it.
